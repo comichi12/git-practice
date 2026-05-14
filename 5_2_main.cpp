@@ -11,10 +11,12 @@ int main()
     s.push(2);
     s.push(3);
 
+    // スタックから値を取り出す
     printf("%d\n", s.pop());
     printf("%d\n", s.pop());
     printf("%d\n", s.pop());
 
+    // 現在のスタックサイズを表示
     printf("size = %d\n", s.size());
 
     return 0;
