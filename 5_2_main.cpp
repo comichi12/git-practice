@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include "5_2_stack.hpp"
 
+// Stack動作確認
+
 int main()
 {
     Stack s;
