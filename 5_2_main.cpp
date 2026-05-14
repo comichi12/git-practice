@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include "5_2_stack.hpp"
+
+int main()
+{
+    Stack s;
+
+    s.push(1);
+    s.push(2);
+    s.push(3);
+
+    printf("%d\n", s.pop());
+    printf("%d\n", s.pop());
+    printf("%d\n", s.pop());
+
+    printf("size = %d\n", s.size());
+
+    return 0;
+}
