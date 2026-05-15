@@ -2,6 +2,7 @@
 #include "5_2_stack.hpp"
 
 // Stack動作確認
+// issue対応：動作確認用コメント
 
 int main()
 {
